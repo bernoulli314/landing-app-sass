@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D-PORT</title>
+
+  <!--links-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+  <!-- Aqui enlazas el CSS que generes al compilar tu Sass.
+       NO escribas estilos en este archivo: todo va en scss/estilos.scss -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ============ NAVEGACION ============ -->
+  <header class="nav">
+    <a href="#inicio" class="nav__logo">D-PORT</a>
+    <ul class="nav__menu">
+      <li class="nav__item"><a href="#features" class="nav__enlace">Funciones</a></li>
+      <li class="nav__item"><a href="#precios" class="nav__enlace">Precios</a></li>
+      <li class="nav__item"><a href="#opiniones" class="nav__enlace">Opiniones</a></li>
+    </ul>
+    <a href="#precios" class="boton boton--primario nav__cta">Organiza tu partido aquí</a>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__contenido">
+        <span class="hero__badge">version0.0001</span>
+        <h1 class="hero__titulo">Tu pasión al siguiente nivel </h1>
+        <p class="hero__subtitulo">
+          Con D-PORT organiza tus pichangas, juega campeonatos, comparte con otros jugadores y analiza tus estadísticas.
+        </p>
+        <div class="hero__acciones">
+          <a href="#precios" class="boton boton--primario">Empezar ahora</a>
+          <a href="#features" class="boton boton--secundario">Ver funciones</a>
+        </div>
+        <p class="hero__nota">¡Saca al MVP que llevas dentro!</p>
+      </div>
+      <div class="hero__visual">
+        <img 
+        src="https://img.magnific.com/foto-gratis/concepto-hacer-deporte_23-2151937746.jpg"
+        alt="Persona realizando actividad física"
+        class="hero__img img">
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features" id="features">
+      <h2 class="features__titulo">Todo lo que necesitas</h2>
+      <p class="features__subtitulo">Herramientas simples que se adaptan a tu ritmo.</p>
+      <div class="features__grid">
+
+        <article class="feature">
+          <div class="feature__icono">1</div>
+          <h3 class="feature__titulo">Crea</h3>
+          <p class="feature__texto">Crea tus propias pichangas junto a tus amigos.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icono">2</div>
+          <h3 class="feature__titulo">Compite</h3>
+          <p class="feature__texto">Participa en campeonatos cercanos y lleva tu equipo a la gloria</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icono">3</div>
+          <h3 class="feature__titulo">Analiza</h3>
+          <p class="feature__texto">Todas tus estadísticas e historial en un solo lugar</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature__icono">3</div>
+          <h3 class="feature__titulo">Comparte</h3>
+          <p class="feature__texto">Comparte tus mejores momentos con cientos de fanáticos del deporte rey</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ PRECIOS ============ -->
+    <section class="precios" id="precios">
+      <h2 class="precios__titulo">Planes para cada equipo</h2>
+      <div class="precios__grid">
+
+        <article class="plan">
+          <h3 class="plan__nombre">Free</h3>
+          <p class="plan__precio">$0<span class="plan__periodo">/mes</span></p>
+          <ul class="plan__lista">
+            <li class="plan__item">Hasta 3 proyectos</li>
+            <li class="plan__item">Tareas ilimitadas</li>
+            <li class="plan__item">App movil</li>
+          </ul>
+          <a href="#" class="boton boton--secundario plan__boton">Empezar</a>
+        </article>
+
+        <article class="plan plan--destacado">
+          <span class="plan__etiqueta">Mas popular</span>
+          <h3 class="plan__nombre">Pro</h3>
+          <p class="plan__precio">$9<span class="plan__periodo">/mes</span></p>
+          <ul class="plan__lista">
+            <li class="plan__item">Proyectos ilimitados</li>
+            <li class="plan__item">Notas conectadas</li>
+            <li class="plan__item">Integraciones</li>
+          </ul>
+          <a href="#" class="boton boton--primario plan__boton">Probar Pro</a>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan__nombre">Team</h3>
+          <p class="plan__precio">$19<span class="plan__periodo">/mes</span></p>
+          <ul class="plan__lista">
+            <li class="plan__item">Todo lo de Pro</li>
+            <li class="plan__item">Espacios de equipo</li>
+            <li class="plan__item">Soporte prioritario</li>
+          </ul>
+          <a href="#" class="boton boton--secundario plan__boton">Contactar</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ OPINIONES ============ -->
+    <section class="opiniones" id="opiniones">
+      <h2 class="opiniones__titulo">Opiniones de cracks</h2>
+      <div class="opiniones__grid">
+
+        <blockquote class="testimonio">
+          <p class="testimonio__texto">"Lejos la mejor app de fútbol de la vida"</p>
+          <footer class="testimonio__autor">Luis, delantero</footer>
+        </blockquote>
+
+        <blockquote class="testimonio">
+          <p class="testimonio__texto">"Por fin una app que me ayuda a sentirme como un profesional"</p>
+          <footer class="testimonio__autor">Alexis, mediocentro</footer>
+        </blockquote>
+
+      </div>
+    </section>
+
+    <!-- ============ LLAMADO A LA ACCION ============ -->
+    <section class="cta">
+      <h2 class="cta__titulo">Empieza a fluir hoy</h2>
+      <p class="cta__texto">Unete a miles de personas que ya organizan mejor su tiempo.</p>
+      <a href="#" class="boton boton--primario cta__boton">Crear cuenta gratis</a>
+    </section>
+
+    <section class="cta">
+      <h2 class="cta__titulo">Empieza a fluir hoy</h2>
+      <p class="cta__texto">Unete a miles de personas que ya organizan mejor su tiempo.</p>
+      <a href="#" class="boton boton--primario cta__boton">Crear cuenta gratis</a>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h4 class="footer__titulo">D-PORT</h4>
+        <a href="#" class="footer__enlace">Sobre nosotros</a>
+        <a href="#" class="footer__enlace">Blog</a>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__titulo">Producto</h4>
+        <a href="#" class="footer__enlace">Funciones</a>
+        <a href="#" class="footer__enlace">Precios</a>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__titulo">Contacto</h4>
+        <a href="#" class="footer__enlace">Soporte</a>
+        <a href="#" class="footer__enlace">Email</a>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 D-PORT - Hecho con Sass.</p>
+  </footer>
+
+</body>
+</html>
